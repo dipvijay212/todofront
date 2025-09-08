@@ -1,0 +1,87 @@
+.todo-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.todo-inputs {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+.todo-inputs input {
+  margin: 5px;
+  padding: 10px;
+  width: 100px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 15px;
+   height: 40px;
+}
+
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.todo-table th,
+.todo-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.todo-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.edit-btn {
+
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+  background-color: #4CAF50;
+}
+
+
+.delete-btn {
+
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #f44336;
+}
+
+.can-btn {
+
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #ff9800;
+}
